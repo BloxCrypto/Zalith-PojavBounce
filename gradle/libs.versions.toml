@@ -55,7 +55,7 @@ netty = "4.2.7.Final"
 # Other plugins
 detekt = "2.0.0-alpha.1"
 gradleGitProperties = "2.5.4"
-dokka = "2.1.0"
+dokka = "2.2.0"
 nodeGradle = "7.1.0"
 
 [libraries]
